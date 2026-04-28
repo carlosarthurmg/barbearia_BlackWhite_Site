@@ -1,0 +1,73 @@
+<svg viewBox="0 0 580 116" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+
+    <!-- Gradiente cromado principal — letras header -->
+    <linearGradient id="chrome-main" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="12%"  stop-color="#e8e8e8" stop-opacity="1"/>
+      <stop offset="30%"  stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="50%"  stop-color="#8a8a8a" stop-opacity="1"/>
+      <stop offset="68%"  stop-color="#e0e0e0" stop-opacity="1"/>
+      <stop offset="84%"  stop-color="#b0b0b0" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#eeeeee" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Reflexo brilhante para dar profundidade metálica -->
+    <linearGradient id="chrome-shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="40%"  stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sombra para profundidade nas letras -->
+    <filter id="letter-shadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <!-- Sombra suave para "Barbearia" e linha -->
+    <filter id="soft-shadow">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+
+  </defs>
+
+  <!-- Fundo transparente — não há rect de fundo -->
+
+  <!-- ══ "Barbearia" — pequeno, acima, espaçado ══ -->
+  <text
+    x="4" y="26"
+    font-family="Rajdhani, 'Arial Narrow', Arial, sans-serif"
+    font-weight="400"
+    font-size="18"
+    fill="#b0b0b0"
+    letter-spacing="6"
+    filter="url(#soft-shadow)">Barbearia</text>
+
+  <!-- ══ Linha horizontal — elemento do rebranding ══ -->
+  <line x1="134" y1="19" x2="572" y2="19" stroke="#666666" stroke-width="1.5"/>
+  <!-- Seta no final da linha -->
+  <polygon points="566,13 576,19 566,25" fill="#666666"/>
+
+  <!-- ══ BLACK — tipografia condensada bold cromada ══ -->
+  <text
+    x="0" y="100"
+    font-family="Rajdhani, 'Arial Narrow', Arial, sans-serif"
+    font-weight="700"
+    font-size="80"
+    fill="url(#chrome-main)"
+    filter="url(#letter-shadow)"
+    letter-spacing="2">BLACK</text>
+
+  <!-- ══ WHITE — mesmo peso, mesmo tamanho ══ -->
+  <text
+    x="302" y="100"
+    font-family="Rajdhani, 'Arial Narrow', Arial, sans-serif"
+    font-weight="700"
+    font-size="80"
+    fill="url(#chrome-main)"
+    filter="url(#letter-shadow)"
+    letter-spacing="2">WHITE</text>
+
+  <!-- Reflexo de brilho sobre as letras (toque metálico) -->
+  <rect x="0" y="36" width="580" height="34" fill="url(#chrome-shine)" rx="0"/>
+
+</svg>

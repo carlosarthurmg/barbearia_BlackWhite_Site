@@ -1,0 +1,47 @@
+<svg viewBox="0 0 580 116" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+
+    <!-- Gradiente cromado mais apagado — adequado para fundo preto -->
+    <linearGradient id="chrome-footer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#aaaaaa" stop-opacity="1"/>
+      <stop offset="18%"  stop-color="#888888" stop-opacity="1"/>
+      <stop offset="38%"  stop-color="#bbbbbb" stop-opacity="1"/>
+      <stop offset="56%"  stop-color="#4a4a4a" stop-opacity="1"/>
+      <stop offset="74%"  stop-color="#909090" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7a7a7a" stop-opacity="1"/>
+    </linearGradient>
+
+  </defs>
+
+  <!-- ══ "Barbearia" — ainda mais discreto no footer ══ -->
+  <text
+    x="4" y="26"
+    font-family="Rajdhani, 'Arial Narrow', Arial, sans-serif"
+    font-weight="400"
+    font-size="18"
+    fill="#555555"
+    letter-spacing="6">Barbearia</text>
+
+  <!-- ══ Linha + seta — bem suave ══ -->
+  <line x1="134" y1="19" x2="572" y2="19" stroke="#383838" stroke-width="1.5"/>
+  <polygon points="566,13 576,19 566,25" fill="#383838"/>
+
+  <!-- ══ BLACK ══ -->
+  <text
+    x="0" y="100"
+    font-family="Rajdhani, 'Arial Narrow', Arial, sans-serif"
+    font-weight="700"
+    font-size="80"
+    fill="url(#chrome-footer)"
+    letter-spacing="2">BLACK</text>
+
+  <!-- ══ WHITE ══ -->
+  <text
+    x="302" y="100"
+    font-family="Rajdhani, 'Arial Narrow', Arial, sans-serif"
+    font-weight="700"
+    font-size="80"
+    fill="url(#chrome-footer)"
+    letter-spacing="2">WHITE</text>
+
+</svg>
